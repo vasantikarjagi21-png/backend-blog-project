@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Blog App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📝 My Blog App</h1>
+
+        <!-- Registration Section -->
+        <div class="card">
+            <h2>User Registration</h2>
+
+            <input type="text" id="registerName" placeholder="Enter your name">
+
+            <input type="email" id="registerEmail" placeholder="Enter your email">
+
+            <input type="password" id="registerPassword" placeholder="Enter your password">
+
+            <button onclick="registerUser()">Register</button>
+
+            <p id="registerMessage"></p>
+        </div>
+
+
+        <!-- Login Section -->
+        <div class="card">
+            <h2>User Login</h2>
+
+            <input type="email" id="loginEmail" placeholder="Enter your email">
+
+            <input type="password" id="loginPassword" placeholder="Enter your password">
+
+            <button onclick="loginUser()">Login</button>
+
+            <p id="loginMessage"></p>
+        </div>
+
+
+        <!-- Create Blog Section -->
+        <div class="card">
+            <h2>Create Blog</h2>
+
+            <input type="text" id="blogTitle" placeholder="Blog title">
+
+            <textarea id="blogContent" placeholder="Write your blog content"></textarea>
+
+            <input type="text" id="blogAuthor" placeholder="Author name">
+
+            <button onclick="createBlog()">Create Blog</button>
+
+            <p id="blogMessage"></p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
